@@ -1,6 +1,5 @@
  git init
  git --version
- git init
  ls -a
  git status
  ls
@@ -17,3 +16,15 @@
  git status
  git restore testing.py
  git status
+ git remote add origin https://github.com/suseta25/github-for-devops.git
+ git remote -v
+ git branch -M master
+ git push origin master
+ git remote -v
+ git remote set-url origin https://github.com/suseta25/github-for-devops.git
+ git remote -v
+ git push origin master
+ git clone https://github.com/LondheShubham153/github-for-devops-workshop.git
+ ls
+ cd github-for-devops-workshop/
+ cd github-for-devops
