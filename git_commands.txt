@@ -1,0 +1,19 @@
+ git init
+ git --version
+ git init
+ ls -a
+ git status
+ ls
+ git status
+ git add testing.py 
+ git status
+ clear
+ git rm --cached testing.py 
+ git status
+ git add .
+ git status
+ git commit -m "added testing files"
+ rm testing.py
+ git status
+ git restore testing.py
+ git status
